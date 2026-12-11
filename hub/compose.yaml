@@ -48,6 +48,7 @@ services:
       start_period: 60s
       retries: 3
     environment:
+      DEMO_CAMERA: ${DEMO_CAMERA:-realcam} # testing purpose
       DATABASE_URL: postgresql://vision:${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in hub/.env}@postgres:5432/vision
       EVIDENCE_DIR: /data/evidence
       CONFIG_DIR: /data/configs
